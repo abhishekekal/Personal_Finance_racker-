@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Personal Finance Tracker</h2>
+
+<button onclick="logout()">Logout</button>
+
+<div class="dashboard-section">
+    <h3>Add Expense</h3>
+    <input id="amount" placeholder="Amount">
+    <input id="category" placeholder="Category">
+    <input id="date" type="date">
+    <button onclick="addExpense()">Add Expense</button>
+</div>
+
+<div class="dashboard-section">
+    <h3>Add Income</h3>
+    <input id="incomeAmount" placeholder="Amount">
+    <input id="source" placeholder="Source">
+    <button onclick="addIncome()">Add Income</button>
+</div>
+
+<div class="dashboard-section">
+    <h3>Set Budget</h3>
+    <input id="budgetCategory" placeholder="Category">
+    <input id="budgetAmount" placeholder="Amount">
+    <button onclick="setBudget()">Set Budget</button>
+</div>
+
+<div class="dashboard-section">
+    <h3>Transaction History</h3>
+    <input id="search" placeholder="Search..." onkeyup="searchTransaction()">
+    <ul id="transactionList"></ul>
+</div>
+
+<div class="progress-container">
+    <div id="progressBar">0%</div>
+</div>
+
+<script src="js/expense.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

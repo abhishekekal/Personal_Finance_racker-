@@ -1,0 +1,184 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* HEADINGS */
+h2 {
+    text-align: center;
+    color: rgb(62, 55, 55);
+    margin-top: 20px;
+}
+
+h3 {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+/* CENTER CARD (LOGIN / REGISTER) */
+.container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #c33764;
+    outline: none;
+    box-shadow: 0 0 8px rgba(195,55,100,0.4);
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* LINKS */
+a {
+    color: #ff416c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* DASHBOARD LAYOUT */
+.dashboard-section {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 85%;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: slideUp 0.5s ease-in-out;
+}
+
+/* LOGOUT BUTTON */
+button[onclick="logout()"] {
+    width: 150px;
+    margin: 20px auto;
+    display: block;
+    background: linear-gradient(90deg, #ff0000, #cc0000);
+}
+
+button[onclick="logout()"]:hover {
+    background: linear-gradient(90deg, #cc0000, #990000);
+}
+
+/* TRANSACTION LIST */
+#transactionList {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#transactionList li {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background: #f1f3f6;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+#transactionList li:hover {
+    background: #e2e6ea;
+    transform: translateX(5px);
+}
+
+/* SEARCH BOX */
+#search {
+    width: 100%;
+}
+
+/* PROGRESS BAR */
+.progress-container {
+    width: 85%;
+    max-width: 600px;
+    margin: 20px auto;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 25px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00c853, #64dd17);
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    line-height: 25px;
+    transition: width 0.5s ease-in-out;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container,
+    .dashboard-section {
+        width: 95%;
+    }
+}
